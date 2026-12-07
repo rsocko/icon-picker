@@ -23,11 +23,11 @@ keyboard shortcuts, complete provider browsing, and live multi-provider search.
 ## Icon catalog updates
 
 Icon catalogs are loaded directly from Iconify and Dashboard Icons, so newly
-published icons become available without a package release. A weekly
+published icons become available without a package release. The manually triggered
 [`Icon provider health`](.github/workflows/icon-providers.yml) workflow checks
 that every upstream catalog remains available and compatible, retries transient
 network failures, and records current provider icon counts in its run summary.
-It can also be run manually from GitHub Actions.
+Run it on demand from GitHub Actions; scheduled checks are disabled.
 
 ## Install
 
